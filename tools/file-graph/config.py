@@ -1,4 +1,4 @@
-"""file-graph config for huh_yunji. Regenerate: python3 tools/file-graph/build.py"""
+"""file-graph config for chiron. Regenerate: python3 tools/file-graph/build.py"""
 import sys
 from ana import ROOT, Repo, render, stats, storage_tokens
 
@@ -53,7 +53,7 @@ def visible(a, b):
 r.shared(visible=visible)
 
 data = r.data(
-    title="huh_yunji (구구단 놀이터)",
+    title="chiron (구구단 놀이터)",
     summary="초등학생용 구구단·셈·파닉스·한글 놀이 웹 게임. 빌드 없이 `index.html`이 `voice.js`·`phonics.js`·`hangul.js`·`dashboard.js`를 불러오고, 로그인과 기록은 Supabase에 둔다. 음성은 로컬 PC의 `tools/voice/` 파이프라인으로 만들어 비공개 버킷에 올린다.",
     contexts={},
     findings=[
